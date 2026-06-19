@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Date Selector Label Wait Test</title>
+</head>
+<body>
+
+<h3>Date selector will appear after 3 seconds</h3>
+
+<div id="dateContainer" style="display:none;">
+  <label for="dateInput" id="dateLabel"></label><br><br>
+  <input type="date" id="dateInput">
+</div>
+
+<script>
+  var testData = "Select your date"; // replace with ${test-data}
+
+  setTimeout(function() {
+    var container = document.getElementById("dateContainer");
+    var label = document.getElementById("dateLabel");
+
+    container.style.display = "block"; // show date selector
+    label.innerText = testData;        // set label dynamically
+  }, 3000);
+</script>
+
+</body>
+</html>
